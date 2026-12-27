@@ -1,0 +1,17 @@
+{
+ "name": "wsl4_gaia",
+ "group": "P4_WSL3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the weak-label-only reference",
+ "metric": "val point mIoU (4 classes)",
+ "value": 0.5198,
+ "chance": 0.5021,
+ "first10_loss": 0.60535,
+ "last10_loss": 0.09727,
+ "gpu_h": 0.481,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 07:02",
+ "notes": "GaIA (Lee et al. 2023): entropy of the prediction splits reliable and uncertain points; uncertain points follow reliable neighbours, embeddings use an additive angular margin to class anchors; class IoU [0.962, 0.541, 0.301, 0.275], reference [0.964, 0.573, 0.263, 0.209]; 8000 steps, batch 8, 35147 labelled points; peak VRAM 4.0 GiB; seed 777"
+}
